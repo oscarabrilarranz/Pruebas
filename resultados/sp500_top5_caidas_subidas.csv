@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Lululemon Athletica,LULU,108.01,101.06,-6.43,8.32,,1417976960.0
-Mayor caída,Las Vegas Sands,LVS,41.15,38.77,-5.78,15.32,,1612000000.0
-Mayor caída,CDW Corporation,CDW,179.1,170.07,-5.04,19.39,,1099100032.0
-Mayor caída,Qualcomm,QCOM,179.27,170.73,-4.76,12.8,,13628000256.0
-Mayor caída,Fiserv,FISV,61.49,58.59,-4.72,7.35,,
-Mayor subida,Bloom Energy,BE,163.02,192.42,18.03,109.33,,518305984.0
-Mayor subida,Seagate Technology,STX,509.66,563.59,10.58,29.55,,4396000256.0
-Mayor subida,Palo Alto Networks,PANW,366.76,403.96,10.14,708.7,,455000000.0
-Mayor subida,Western Digital,WDC,292.11,321.63,10.11,11.31,,9912999936.0
-Mayor subida,Coherent Corp.,COHR,223.79,242.64,8.42,50.24,,961699008.0
+Mayor caída,Alexandria Real Estate Equities,ARE,43.95,39.92,-9.17,-42.37,,-1433259008
+Mayor caída,NetApp,NTAP,179.74,168.25,-6.39,22.34,,1418000000
+Mayor caída,Skyworks Solutions,SWKS,84.35,79.06,-6.27,69.4,,172100000
+Mayor caída,Nucor,NUE,268.83,255.57,-4.93,16.31,,3583000064
+Mayor caída,Intel,INTC,62.54,59.65,-4.63,33.35,,-12032000000
+Mayor subida,Moderna,MRNA,238.53,256.26,7.43,-61.18,,-2788999936
+Mayor subida,IQVIA,IQV,252.39,265.63,5.25,32.64,,1394000000
+Mayor subida,Charles River Laboratories,CRL,344.8,362.44,5.12,394.21,,40187000
+Mayor subida,"Illumina, Inc.",ILMN,208.35,216.72,4.02,37.28,,895000000
+Mayor subida,Quanta Services,PWR,652.43,678.52,4.0,61.4,,1682315008
