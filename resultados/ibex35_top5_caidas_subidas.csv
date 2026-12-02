@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,ACS,ACS.MC,82.85,,,17.42,,1084339968
-Mayor caída,Acerinox,ACX.MC,14.88,,,28.17,,114926000
-Mayor caída,Amadeus IT Group,AMS.MC,62.76,,,20.3,,1330000000
-Mayor caída,Acciona,ANA.MC,187.3,,,28.17,,360000000
-Mayor caída,Acciona Energía,ANE.MC,19.79,,,34.96,,182000000
-Mayor subida,ACS,ACS.MC,82.85,,,17.42,,1084339968
-Mayor subida,Acerinox,ACX.MC,14.88,,,28.17,,114926000
-Mayor subida,Amadeus IT Group,AMS.MC,62.76,,,20.3,,1330000000
-Mayor subida,Acciona,ANA.MC,187.3,,,28.17,,360000000
-Mayor subida,Acciona Energía,ANE.MC,19.79,,,34.96,,182000000
+Mayor caída,Grifols,GRF.MC,10.65,9.87,-7.32,13.9,,489000000
+Mayor caída,Logista,LOG.MC,40.6,40.0,-1.48,18.78,,282036000
+Mayor caída,Redeia Corporación,RED.MC,17.0,16.87,-0.76,17.95,,508798016
+Mayor caída,AENA,AENA.MC,28.56,28.44,-0.42,14.29,,2331990016
+Mayor caída,Amadeus IT Group,AMS.MC,62.72,62.46,-0.41,20.08,,1330000000
+Mayor subida,Inditex,ITX.MC,57.7,59.44,3.02,28.85,,6408999936
+Mayor subida,Repsol,REP.MC,28.73,29.55,2.85,5.21,,5661000192
+Mayor subida,Acciona,ANA.MC,188.4,192.7,2.28,29.11,,360000000
+Mayor subida,Indra,IDR.MC,60.1,61.24,1.9,18.17,,500028992
+Mayor subida,Cellnex Telecom,CLNX.MC,25.24,25.69,1.78,-639.21,,-316776000
