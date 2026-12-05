@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Dexcom,DXCM,85.09,71.53,-15.94,28.16,,991000000
-Mayor caída,Hormel Foods,HRL,22.07,19.46,-11.83,31.38,,342711008
-Mayor caída,Coinbase,COIN,108.1,97.2,-10.08,38.15,,-701620992
-Mayor caída,Copart,CPRT,29.66,27.85,-6.09,18.69,,1407548032
-Mayor caída,GoDaddy,GDDY,103.3,97.27,-5.84,13.38,,961600000
-Mayor subida,"F5, Inc.",FFIV,331.72,393.58,18.65,31.43,,722148992
-Mayor subida,Biogen,BIIB,259.67,304.92,17.43,132.08,,347500000
-Mayor subida,Palo Alto Networks,PANW,404.58,463.59,14.58,813.5,,455000000
-Mayor subida,CrowdStrike,CRWD,239.25,273.76,14.42,2280.88,,96627000
-Mayor subida,Sandisk,SNDK,90.07,101.4,12.58,6.47,,19421999104
+Mayor caída,Coherent Corp.,COHR,270.04,244.3,-9.53,50.58,,961699008
+Mayor caída,Oracle Corporation,ORCL,107.69,97.52,-9.44,15.29,,18736001024
+Mayor caída,Monolithic Power Systems,MPWR,1458.09,1339.74,-8.12,73.45,,893246976
+Mayor caída,Advanced Micro Devices,AMD,490.43,451.14,-8.01,96.4,,7725000192
+Mayor caída,Broadcom,AVGO,344.08,317.18,-7.82,38.45,,38264999936
+Mayor subida,Fortinet,FTNT,164.58,178.25,8.31,58.25,,2282299904
+Mayor subida,Akamai Technologies,AKAM,101.44,108.82,7.28,42.34,,387899008
+Mayor subida,Ulta Beauty,ULTA,636.45,673.89,5.88,24.56,,1230829056
+Mayor subida,Ford Motor Company,F,11.32,11.98,5.83,6.42,,-7793999872
+Mayor subida,Cooper Companies (The),COO,57.78,61.06,5.68,19.82,,596600000
