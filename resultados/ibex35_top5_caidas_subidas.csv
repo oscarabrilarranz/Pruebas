@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Iberdrola,IBE.MC,23.82,23.94,0.5,32.35,,5438099968
-Mayor caída,Telefónica,TEF.MC,3.4,3.42,0.59,8.42,,-2078000000
-Mayor caída,ACS,ACS.MC,85.3,,,16.95,,1084339968
-Mayor caída,Acerinox,ACX.MC,14.71,,,27.62,,114926000
-Mayor caída,Amadeus IT Group,AMS.MC,63.22,,,20.35,,1330000000
-Mayor subida,Telefónica,TEF.MC,3.4,3.42,0.59,8.42,,-2078000000
-Mayor subida,Iberdrola,IBE.MC,23.82,23.94,0.5,32.35,,5438099968
-Mayor subida,ACS,ACS.MC,85.3,,,16.95,,1084339968
-Mayor subida,Acerinox,ACX.MC,14.71,,,27.62,,114926000
-Mayor subida,Amadeus IT Group,AMS.MC,63.22,,,20.35,,1330000000
+Mayor caída,ACS,ACS.MC,83.9,,,17.18,,1084339968
+Mayor caída,Acerinox,ACX.MC,14.64,,,27.42,,114926000
+Mayor caída,Amadeus IT Group,AMS.MC,63.3,,,20.57,,1330000000
+Mayor caída,Acciona,ANA.MC,192.6,,,28.66,,360000000
+Mayor caída,Acciona Energía,ANE.MC,20.14,,,34.89,,182000000
+Mayor subida,ACS,ACS.MC,83.9,,,17.18,,1084339968
+Mayor subida,Acerinox,ACX.MC,14.64,,,27.42,,114926000
+Mayor subida,Amadeus IT Group,AMS.MC,63.3,,,20.57,,1330000000
+Mayor subida,Acciona,ANA.MC,192.6,,,28.66,,360000000
+Mayor subida,Acciona Energía,ANE.MC,20.14,,,34.89,,182000000
