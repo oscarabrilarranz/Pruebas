@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,ACS,ACS.MC,83.65,,,17.46,,1084339968
-Mayor caída,Acerinox,ACX.MC,14.53,,,27.38,,114926000
-Mayor caída,Amadeus IT Group,AMS.MC,63.96,,,20.64,,1330000000
-Mayor caída,Acciona,ANA.MC,189.7,,,28.88,,360000000
-Mayor caída,Acciona Energía,ANE.MC,19.89,,,34.86,,182000000
-Mayor subida,ACS,ACS.MC,83.65,,,17.46,,1084339968
-Mayor subida,Acerinox,ACX.MC,14.53,,,27.38,,114926000
-Mayor subida,Amadeus IT Group,AMS.MC,63.96,,,20.64,,1330000000
-Mayor subida,Acciona,ANA.MC,189.7,,,28.88,,360000000
-Mayor subida,Acciona Energía,ANE.MC,19.89,,,34.86,,182000000
+Mayor caída,Repsol,REP.MC,27.53,26.37,-4.21,4.68,,5661000192
+Mayor caída,Mapfre,MAP.MC,4.01,3.89,-3.19,10.23,,1227900032
+Mayor caída,BBVA,BBVA.MC,21.77,21.25,-2.39,10.84,,11201999872
+Mayor caída,Santander,SAN.MC,10.55,10.34,-1.97,11.36,,13228999680
+Mayor caída,Merlin Properties,MRL.MC,11.32,11.18,-1.24,7.55,,872656000
+Mayor subida,Telefónica,TEF.MC,3.42,3.47,1.58,8.54,,-2078000000
+Mayor subida,Iberdrola,IBE.MC,23.12,23.02,-0.43,31.11,,5438099968
+Mayor subida,Enagás,ENG.MC,19.19,19.04,-0.78,14.0,,280412000
+Mayor subida,Merlin Properties,MRL.MC,11.32,11.18,-1.24,7.55,,872656000
+Mayor subida,Santander,SAN.MC,10.55,10.34,-1.97,11.36,,13228999680
