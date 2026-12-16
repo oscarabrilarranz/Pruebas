@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Bankinter,BKT.MC,12.98,12.65,-2.5,9.96,,1179138048
-Mayor caída,Repsol,REP.MC,26.4,25.95,-1.7,4.61,,5661000192
-Mayor caída,Banco Sabadell,SAB.MC,3.37,3.32,-1.48,13.29,,1012691968
-Mayor caída,ArcelorMittal,MTS.MC,53.92,53.2,-1.34,45.08,,1044000000
-Mayor caída,Santander,SAN.MC,10.27,10.14,-1.29,11.14,,13228999680
-Mayor subida,Telefónica,TEF.MC,3.55,3.57,0.54,8.79,,-2078000000
-Mayor subida,Laboratorios Rovi [es],ROVI.MC,64.3,64.6,0.47,16.07,,205568992
-Mayor subida,Santander,SAN.MC,10.27,10.14,-1.29,11.14,,13228999680
-Mayor subida,ArcelorMittal,MTS.MC,53.92,53.2,-1.34,45.08,,1044000000
-Mayor subida,Banco Sabadell,SAB.MC,3.37,3.32,-1.48,13.29,,1012691968
+Mayor caída,ACS,ACS.MC,84.95,,,17.2,,1084339968
+Mayor caída,Acerinox,ACX.MC,14.56,,,26.96,,114926000
+Mayor caída,Amadeus IT Group,AMS.MC,61.06,,,19.41,,1330000000
+Mayor caída,Acciona,ANA.MC,188.3,,,27.79,,360000000
+Mayor caída,Acciona Energía,ANE.MC,19.82,,,34.11,,182000000
+Mayor subida,ACS,ACS.MC,84.95,,,17.2,,1084339968
+Mayor subida,Acerinox,ACX.MC,14.56,,,26.96,,114926000
+Mayor subida,Amadeus IT Group,AMS.MC,61.06,,,19.41,,1330000000
+Mayor subida,Acciona,ANA.MC,188.3,,,27.79,,360000000
+Mayor subida,Acciona Energía,ANE.MC,19.82,,,34.11,,182000000
