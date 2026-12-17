@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,3M,MMM,178.25,,,27.15,,3536000000
-Mayor caída,A. O. Smith,AOS,60.91,,,16.68,,494600000
-Mayor caída,Abbott Laboratories,ABT,103.45,,,39.25,,4677000192
-Mayor caída,AbbVie,ABBV,280.53,,,48.88,,10302999552
-Mayor caída,Accenture,ACN,227.78,,,16.29,,8367055872
-Mayor subida,3M,MMM,178.25,,,27.15,,3536000000
-Mayor subida,A. O. Smith,AOS,60.91,,,16.68,,494600000
-Mayor subida,Abbott Laboratories,ABT,103.45,,,39.25,,4677000192
-Mayor subida,AbbVie,ABBV,280.53,,,48.88,,10302999552
-Mayor subida,Accenture,ACN,227.78,,,16.29,,8367055872
+Mayor caída,Lennar,LEN,69.93,66.09,-5.49,12.61,,831984000
+Mayor caída,TKO Group Holdings,TKO,221.29,210.54,-4.86,56.29,,287243008
+Mayor caída,Fair Isaac,FICO,658.01,633.13,-3.78,17.43,,834966976
+Mayor caída,Accenture,ACN,220.9,213.98,-3.13,16.21,,8367055872
+Mayor caída,GoDaddy,GDDY,101.61,98.83,-2.74,13.59,,961600000
+Mayor subida,Robinhood Markets,HOOD,64.6,72.43,12.12,33.38,,1984000000
+Mayor subida,Nvidia,NVDA,123.28,137.77,11.75,14.8,,226256994304
+Mayor subida,Advanced Micro Devices,AMD,454.45,507.18,11.6,108.37,,7725000192
+Mayor subida,Monolithic Power Systems,MPWR,1382.66,1539.97,11.38,84.94,,893246976
+Mayor subida,Seagate Technology,STX,567.56,630.78,11.14,33.08,,4396000256
