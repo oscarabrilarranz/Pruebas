@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Hubbell Incorporated,HUBB,423.76,411.92,-2.79,24.16,,907600000
-Mayor caída,3M,MMM,181.51,,,26.6,,3536000000
-Mayor caída,A. O. Smith,AOS,63.35,,,17.25,,494600000
-Mayor caída,Abbott Laboratories,ABT,103.67,,,38.6,,4677000192
-Mayor caída,AbbVie,ABBV,286.58,,,48.2,,10302999552
-Mayor subida,Hubbell Incorporated,HUBB,423.76,411.92,-2.79,24.16,,907600000
-Mayor subida,3M,MMM,181.51,,,26.6,,3536000000
-Mayor subida,A. O. Smith,AOS,63.35,,,17.25,,494600000
-Mayor subida,Abbott Laboratories,ABT,103.67,,,38.6,,4677000192
-Mayor subida,AbbVie,ABBV,286.58,,,48.2,,10302999552
+Mayor caída,3M,MMM,178.25,,,27.15,,3536000000
+Mayor caída,A. O. Smith,AOS,60.91,,,16.68,,494600000
+Mayor caída,Abbott Laboratories,ABT,103.45,,,39.25,,4677000192
+Mayor caída,AbbVie,ABBV,280.53,,,48.88,,10302999552
+Mayor caída,Accenture,ACN,227.78,,,16.29,,8367055872
+Mayor subida,3M,MMM,178.25,,,27.15,,3536000000
+Mayor subida,A. O. Smith,AOS,60.91,,,16.68,,494600000
+Mayor subida,Abbott Laboratories,ABT,103.45,,,39.25,,4677000192
+Mayor subida,AbbVie,ABBV,280.53,,,48.88,,10302999552
+Mayor subida,Accenture,ACN,227.78,,,16.29,,8367055872
