@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,ACS,ACS.MC,85.05,,,17.71,,1084339968
-Mayor caída,Acerinox,ACX.MC,14.81,,,28.75,,114926000
-Mayor caída,Amadeus IT Group,AMS.MC,61.82,,,19.96,,1330000000
-Mayor caída,Acciona,ANA.MC,180.4,,,27.39,,360000000
-Mayor caída,Acciona Energía,ANE.MC,19.01,,,33.53,,182000000
-Mayor subida,ACS,ACS.MC,85.05,,,17.71,,1084339968
-Mayor subida,Acerinox,ACX.MC,14.81,,,28.75,,114926000
-Mayor subida,Amadeus IT Group,AMS.MC,61.82,,,19.96,,1330000000
-Mayor subida,Acciona,ANA.MC,180.4,,,27.39,,360000000
-Mayor subida,Acciona Energía,ANE.MC,19.01,,,33.53,,182000000
+Mayor caída,International Airlines Group,IAG.MC,5.5,5.44,-0.95,8.38,,2903000064
+Mayor caída,Cellnex Telecom,CLNX.MC,26.51,26.42,-0.34,-397.77,,-316776000
+Mayor caída,Solaria,SLR.MC,14.18,14.15,-0.25,7.9,,173390000
+Mayor caída,Fluidra,FDR.MC,18.59,18.55,-0.22,21.08,,166360000
+Mayor caída,Puig,PUIG.MC,21.38,21.34,-0.19,20.72,,581502976
+Mayor subida,Laboratorios Rovi [es],ROVI.MC,67.75,69.9,3.17,17.13,,205568992
+Mayor subida,Logista,LOG.MC,36.1,37.06,2.66,17.4,,282036000
+Mayor subida,Telefónica,TEF.MC,3.6,3.69,2.41,9.17,,-2078000000
+Mayor subida,Mapfre,MAP.MC,3.98,4.05,1.86,10.66,,1227900032
+Mayor subida,Acciona,ANA.MC,181.3,183.9,1.43,27.78,,360000000
