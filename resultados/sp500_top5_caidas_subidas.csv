@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,3M,MMM,185.43,,,27.08,,3536000000
-Mayor caída,A. O. Smith,AOS,60.86,,,17.12,,494600000
-Mayor caída,Abbott Laboratories,ABT,104.93,,,38.95,,4677000192
-Mayor caída,AbbVie,ABBV,285.17,,,49.28,,10302999552
-Mayor caída,Accenture,ACN,222.15,,,15.53,,8594613248
-Mayor subida,3M,MMM,185.43,,,27.08,,3536000000
-Mayor subida,A. O. Smith,AOS,60.86,,,17.12,,494600000
-Mayor subida,Abbott Laboratories,ABT,104.93,,,38.95,,4677000192
-Mayor subida,AbbVie,ABBV,285.17,,,49.28,,10302999552
-Mayor subida,Accenture,ACN,222.15,,,15.53,,8594613248
+Mayor caída,Cadence Design Systems,CDNS,322.41,277.71,-13.86,55.21,,1380619008
+Mayor caída,Coherent Corp.,COHR,284.54,248.63,-12.62,51.48,,961699008
+Mayor caída,Synopsys,SNPS,472.57,422.1,-10.68,102.7,,789894976
+Mayor caída,Teradyne,TER,244.31,223.92,-8.35,25.74,,1373069056
+Mayor caída,Lumentum,LITE,688.78,632.87,-8.12,15.76,,-6578999808
+Mayor subida,Expand Energy,EXE,81.83,85.89,4.96,7.26,,2752999936
+Mayor subida,EQT Corporation,EQT,46.35,48.4,4.42,11.47,,2654444032
+Mayor subida,Gilead Sciences,GILD,155.66,161.51,3.76,15.95,,-3862000128
+Mayor subida,GoDaddy,GDDY,101.27,104.96,3.64,14.44,,961600000
+Mayor subida,Occidental Petroleum,OXY,50.98,52.37,2.73,11.66,,4525000192
