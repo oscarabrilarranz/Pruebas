@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,International Airlines Group,IAG.MC,5.5,5.44,-0.95,8.38,,2903000064
-Mayor caída,Cellnex Telecom,CLNX.MC,26.51,26.42,-0.34,-397.77,,-316776000
-Mayor caída,Solaria,SLR.MC,14.18,14.15,-0.25,7.9,,173390000
-Mayor caída,Fluidra,FDR.MC,18.59,18.55,-0.22,21.08,,166360000
-Mayor caída,Puig,PUIG.MC,21.38,21.34,-0.19,20.72,,581502976
-Mayor subida,Laboratorios Rovi [es],ROVI.MC,67.75,69.9,3.17,17.13,,205568992
-Mayor subida,Logista,LOG.MC,36.1,37.06,2.66,17.4,,282036000
-Mayor subida,Telefónica,TEF.MC,3.6,3.69,2.41,9.17,,-2078000000
-Mayor subida,Mapfre,MAP.MC,3.98,4.05,1.86,10.66,,1227900032
-Mayor subida,Acciona,ANA.MC,181.3,183.9,1.43,27.78,,360000000
+Mayor caída,Laboratorios Rovi [es],ROVI.MC,69.9,68.95,-1.36,17.15,,205568992
+Mayor caída,Redeia Corporación,RED.MC,16.97,16.97,0.0,18.05,,508798016
+Mayor caída,Repsol,REP.MC,28.04,28.08,0.14,4.99,,5661000192
+Mayor caída,Inditex,ITX.MC,59.26,59.44,0.3,28.17,,6579999744
+Mayor caída,CaixaBank,CABK.MC,10.73,10.78,0.56,11.72,,6176000000
+Mayor subida,Acciona Energía,ANE.MC,19.32,19.76,2.28,34.67,,182000000
+Mayor subida,Acerinox,ACX.MC,15.4,15.68,1.82,29.58,,114926000
+Mayor subida,Acciona,ANA.MC,183.9,187.2,1.79,28.28,,360000000
+Mayor subida,Cellnex Telecom,CLNX.MC,26.42,26.89,1.78,-404.85,,-316776000
+Mayor subida,Endesa,ELE.MC,43.92,44.68,1.73,18.77,,2448999936
