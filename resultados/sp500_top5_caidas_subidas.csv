@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Cadence Design Systems,CDNS,322.41,277.71,-13.86,55.21,,1380619008
-Mayor caída,Coherent Corp.,COHR,284.54,248.63,-12.62,51.48,,961699008
-Mayor caída,Synopsys,SNPS,472.57,422.1,-10.68,102.7,,789894976
-Mayor caída,Teradyne,TER,244.31,223.92,-8.35,25.74,,1373069056
-Mayor caída,Lumentum,LITE,688.78,632.87,-8.12,15.76,,-6578999808
-Mayor subida,Expand Energy,EXE,81.83,85.89,4.96,7.26,,2752999936
-Mayor subida,EQT Corporation,EQT,46.35,48.4,4.42,11.47,,2654444032
-Mayor subida,Gilead Sciences,GILD,155.66,161.51,3.76,15.95,,-3862000128
-Mayor subida,GoDaddy,GDDY,101.27,104.96,3.64,14.44,,961600000
-Mayor subida,Occidental Petroleum,OXY,50.98,52.37,2.73,11.66,,4525000192
+Mayor caída,eBay Inc.,EBAY,101.13,98.3,-2.8,21.0,,2102000000
+Mayor caída,Expedia Group,EXPE,239.17,233.08,-2.55,13.53,,2107000064
+Mayor caída,CoStar Group,CSGP,32.15,31.36,-2.46,74.67,,179000000
+Mayor caída,Rocket Companies,RKT,15.68,15.36,-2.04,23.66,,1304000000
+Mayor caída,GoDaddy,GDDY,104.96,102.85,-2.01,14.15,,961600000
+Mayor subida,Supermicro,SMCI,25.98,27.4,5.47,5.78,,3294405120
+Mayor subida,Coherent Corp.,COHR,248.63,261.73,5.27,62.02,,961699008
+Mayor subida,Bloom Energy,BE,207.01,217.51,5.07,134.27,,518305984
+Mayor subida,Nvidia,NVDA,134.93,140.81,4.36,15.86,,226256994304
+Mayor subida,Lululemon Athletica,LULU,91.71,95.47,4.1,8.28,,1302592000
