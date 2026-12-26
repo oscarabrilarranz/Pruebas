@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
 Mayor caída,Teradyne,TER,226.39,220.35,-2.67,25.33,,1373069056
-Mayor caída,Ciena,CIEN,274.38,267.35,-2.56,49.69,,848611008
-Mayor caída,Marvell Technology,MRVL,164.58,160.61,-2.41,101.01,,1431699968
+Mayor caída,Ciena,CIEN,274.38,267.35,-2.56,46.02,,848611008
+Mayor caída,Marvell Technology,MRVL,164.58,160.61,-2.41,100.38,,1431699968
 Mayor caída,Bloom Energy,BE,217.51,212.42,-2.34,131.12,,518305984
-Mayor caída,Corning Inc.,GLW,109.1,107.11,-1.82,43.54,,2150000128
-Mayor subida,Generac,GNRC,225.12,239.55,6.41,47.25,,301257984
+Mayor caída,Corning Inc.,GLW,109.1,107.11,-1.82,43.36,,2150000128
+Mayor subida,Generac,GNRC,225.12,239.55,6.41,46.25,,301257984
 Mayor subida,"Tapestry, Inc.",TPR,122.76,129.87,5.79,16.69,,1612700032
-Mayor subida,Las Vegas Sands,LVS,35.21,36.61,3.98,15.25,,1612000000
-Mayor subida,Axon Enterprise,AXON,423.93,440.53,3.92,141.65,,258490000
+Mayor subida,Las Vegas Sands,LVS,35.21,36.61,3.98,15.0,,1612000000
+Mayor subida,Axon Enterprise,AXON,423.93,440.53,3.92,146.36,,258490000
 Mayor subida,Coinbase,COIN,98.23,101.72,3.55,40.84,,-701620992
