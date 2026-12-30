@@ -1,11 +1,11 @@
 Tipo,Empresa,Ticker,Cierre ayer,Cierre hoy,Variación %,PER,Ratio deuda,Beneficio neto
-Mayor caída,Moderna,MRNA,250.86,234.82,-6.39,-56.06,,-2788999936
-Mayor caída,Expand Energy,EXE,86.14,82.36,-4.39,7.11,,2752999936
-Mayor caída,Robinhood Markets,HOOD,76.64,73.83,-3.67,34.02,,1984000000
-Mayor caída,EQT Corporation,EQT,48.75,46.99,-3.61,11.14,,2654444032
-Mayor caída,Coinbase,COIN,101.72,98.08,-3.58,39.38,,-701620992
-Mayor subida,Dollar Tree,DLTR,147.31,153.58,4.26,18.59,,1605500032
-Mayor subida,Lam Research,LRCX,179.05,185.93,3.84,27.71,,8449873920
-Mayor subida,Dollar General,DG,139.51,144.42,3.52,18.26,,1748692992
-Mayor subida,Teradyne,TER,220.35,228.06,3.5,26.21,,1373069056
-Mayor subida,Hershey Company (The),HSY,174.74,180.25,3.15,20.39,,1793601024
+Mayor caída,3M,MMM,189.33,,,28.46,,3536000000
+Mayor caída,A. O. Smith,AOS,61.66,,,17.24,,494600000
+Mayor caída,Abbott Laboratories,ABT,107.52,,,39.92,,4677000192
+Mayor caída,AbbVie,ABBV,293.21,,,50.69,,10302999552
+Mayor caída,Accenture,ACN,227.42,,,16.39,,8594613248
+Mayor subida,3M,MMM,189.33,,,28.46,,3536000000
+Mayor subida,A. O. Smith,AOS,61.66,,,17.24,,494600000
+Mayor subida,Abbott Laboratories,ABT,107.52,,,39.92,,4677000192
+Mayor subida,AbbVie,ABBV,293.21,,,50.69,,10302999552
+Mayor subida,Accenture,ACN,227.42,,,16.39,,8594613248
